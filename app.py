@@ -4,6 +4,27 @@ import folium
 import pandas as pd
 import streamlit as st
 from streamlit_folium import st_folium
+import base64
+
+
+def get_base64_image(image_path: str) -> str:
+    with open(image_path, "rb") as img_file:
+        return base64.b64encode(img_file.read()).decode("utf-8")
+
+
+sticker_path = "images/maid_sticker.png"
+if os.path.exists(sticker_path):
+    sticker_b64 = get_base64_image(sticker_path)
+    sticker_icon = folium.CustomIcon(
+        icon_image=f"data:image/png;base64,{sticker_b64}",
+        icon_size=(64, 64),
+    )
+    folium.Marker(
+        location=[12.9029, 77.5211],
+        popup="Local Shop Guide Helper!",
+        tooltip="Need help picking a spot?",
+        icon=sticker_icon,
+    ).add_to(m)
 
 DATA_FILE = "stores_data.json"
 
