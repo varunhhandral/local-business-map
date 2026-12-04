@@ -1,30 +1,392 @@
 [
   {
     "id": "store-1",
-    "name": "Channasandra Fresh Bakehouse",
-    "category": "Bakery",
-    "lat": 12.9985,
-    "lon": 77.7115,
-    "image": "images/bakery.jpg",
-    "promo": "15% off sourdough & evening pastries after 6 PM",
+    "name": "CNS Pastries ( Pure Vegetarian Cake Shop )",
+    "category": "Food & Drinks",
+    "lat": 12.9029819,
+    "lon": 77.5191214,
+    "image": "images/store-1.jpg",
+    "promo": "Community passport offer — ask in store",
     "items": [
-      {"item": "Artisan Sourdough Loaf", "price": 180, "quantity": 12},
-      {"item": "Butter Croissant", "price": 95, "quantity": 20},
-      {"item": "Filter Coffee Cold Brew", "price": 140, "quantity": 8}
+      {"item": "Eggless Truffle Pastry", "price": 90, "quantity": 15},
+      {"item": "Pineapple Bento Cake", "price": 320, "quantity": 8}
     ]
   },
   {
     "id": "store-2",
-    "name": "Neighborhood Organic Grocer",
-    "category": "Grocery",
-    "lat": 12.9942,
-    "lon": 77.7168,
-    "image": "images/grocer.jpg",
-    "promo": "Buy 2 kg farm tomatoes, get free curry leaves",
+    "name": "The Amritham Cafe",
+    "category": "Food & Drinks",
+    "lat": 12.9026636,
+    "lon": 77.5189954,
+    "image": "images/store-2.jpg",
+    "promo": "Community passport offer — ask in store",
     "items": [
-      {"item": "Farm Tomatoes (1 kg)", "price": 45, "quantity": 35},
-      {"item": "A2 Desi Ghee (500 ml)", "price": 620, "quantity": 10},
-      {"item": "Cold-Pressed Groundnut Oil (1 L)", "price": 240, "quantity": 15}
+      {"item": "Filter Coffee", "price": 35, "quantity": 40},
+      {"item": "Masala Dosa", "price": 80, "quantity": 25}
+    ]
+  },
+  {
+    "id": "store-3",
+    "name": "Nisarga gobi centre",
+    "category": "Food & Drinks",
+    "lat": 12.9028947,
+    "lon": 77.518572,
+    "image": "images/store-3.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Gobi Manchurian", "price": 75, "quantity": 30},
+      {"item": "Veg Noodles", "price": 85, "quantity": 20}
+    ]
+  },
+  {
+    "id": "store-4",
+    "name": "Velvet Scoops",
+    "category": "Food & Drinks",
+    "lat": 12.9027551,
+    "lon": 77.5183553,
+    "image": "images/store-4.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Double Scoop Sundae", "price": 120, "quantity": 20},
+      {"item": "Belgian Chocolate Cone", "price": 70, "quantity": 25}
+    ]
+  },
+  {
+    "id": "store-5",
+    "name": "Absolute shawarma @RNSIT",
+    "category": "Food & Drinks",
+    "lat": 12.9025488,
+    "lon": 77.5195049,
+    "image": "images/store-5.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Classic Chicken Shawarma Roll", "price": 110, "quantity": 30},
+      {"item": "Peri Peri Shawarma Plate", "price": 150, "quantity": 18}
+    ]
+  },
+  {
+    "id": "store-6",
+    "name": "EAT 'N' JOY",
+    "category": "Food & Drinks",
+    "lat": 12.9023924,
+    "lon": 77.5199163,
+    "image": "images/store-6.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Cheese Burger", "price": 95, "quantity": 22},
+      {"item": "Cold Coffee", "price": 80, "quantity": 25}
+    ]
+  },
+  {
+    "id": "store-7",
+    "name": "Karnataka Hindu Military Hotel",
+    "category": "Food & Drinks",
+    "lat": 12.902428,
+    "lon": 77.5197867,
+    "image": "images/store-7.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Nati Style Meals", "price": 190, "quantity": 20},
+      {"item": "Chicken Pepper Fry", "price": 210, "quantity": 15}
+    ]
+  },
+  {
+    "id": "store-8",
+    "name": "Tony’s Corner",
+    "category": "Food & Drinks",
+    "lat": 12.9023123,
+    "lon": 77.5200013,
+    "image": "images/store-8.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Grilled Sandwich", "price": 85, "quantity": 24},
+      {"item": "French Fries", "price": 70, "quantity": 30}
+    ]
+  },
+  {
+    "id": "store-9",
+    "name": "Bhavanaas Foods",
+    "category": "Food & Drinks",
+    "lat": 12.9020394,
+    "lon": 77.5201109,
+    "image": "images/store-9.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "South Indian Thali", "price": 140, "quantity": 25},
+      {"item": "Idli Vada Combo", "price": 65, "quantity": 35}
+    ]
+  },
+  {
+    "id": "store-10",
+    "name": "Park Inn Family Restaurant",
+    "category": "Food & Drinks",
+    "lat": 12.9032257,
+    "lon": 77.5203067,
+    "image": "images/store-10.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Paneer Butter Masala", "price": 220, "quantity": 16},
+      {"item": "Garlic Naan", "price": 50, "quantity": 40}
+    ]
+  },
+  {
+    "id": "store-11",
+    "name": "Saras clothing factory outlet - RR NAGAR",
+    "category": "Retail & Goods",
+    "lat": 12.9027107,
+    "lon": 77.5187926,
+    "image": "images/store-11.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Cotton Casual Shirt", "price": 599, "quantity": 18},
+      {"item": "Everyday T-Shirt", "price": 349, "quantity": 25}
+    ]
+  },
+  {
+    "id": "store-12",
+    "name": "New Selection Sirivella Rajak",
+    "category": "Retail & Goods",
+    "lat": 12.9027669,
+    "lon": 77.5185781,
+    "image": "images/store-12.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Printed Kurti", "price": 499, "quantity": 20},
+      {"item": "Dupatta Set", "price": 399, "quantity": 15}
+    ]
+  },
+  {
+    "id": "store-13",
+    "name": "Bata Shoe Store - Rajarajeshwari Nagar, Bengaluru",
+    "category": "Retail & Goods",
+    "lat": 12.9029399,
+    "lon": 77.5189169,
+    "image": "images/store-13.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Daily Walking Shoes", "price": 1299, "quantity": 12},
+      {"item": "Comfort Sandals", "price": 699, "quantity": 16}
+    ]
+  },
+  {
+    "id": "store-14",
+    "name": "Jain Book and stationery",
+    "category": "Retail & Goods",
+    "lat": 12.9025927,
+    "lon": 77.5193729,
+    "image": "images/store-14.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Ruled Lab Record Book", "price": 120, "quantity": 30},
+      {"item": "Scientific Calculator", "price": 850, "quantity": 10}
+    ]
+  },
+  {
+    "id": "store-15",
+    "name": "Naachi",
+    "category": "Retail & Goods",
+    "lat": 12.9025283,
+    "lon": 77.5206907,
+    "image": "images/store-15.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Ethnic Co-ord Set", "price": 899, "quantity": 14},
+      {"item": "Handcrafted Tote Bag", "price": 450, "quantity": 12}
+    ]
+  },
+  {
+    "id": "store-16",
+    "name": "ZECODE – RR Nagar, Bengaluru",
+    "category": "Retail & Goods",
+    "lat": 12.9026859,
+    "lon": 77.5188989,
+    "image": "images/store-16.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Relaxed Fit Jeans", "price": 999, "quantity": 18},
+      {"item": "Oversized Graphic Tee", "price": 499, "quantity": 24}
+    ]
+  },
+  {
+    "id": "store-17",
+    "name": "Oakville",
+    "category": "Retail & Goods",
+    "lat": 12.9024864,
+    "lon": 77.5200707,
+    "image": "images/store-17.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Linen Formal Shirt", "price": 1199, "quantity": 14},
+      {"item": "Chino Trousers", "price": 1099, "quantity": 16}
+    ]
+  },
+  {
+    "id": "store-18",
+    "name": "Deluxe Fashion",
+    "category": "Retail & Goods",
+    "lat": 12.9032882,
+    "lon": 77.5171337,
+    "image": "images/store-18.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Festive Kurta Set", "price": 1150, "quantity": 12},
+      {"item": "Cotton Stole", "price": 250, "quantity": 20}
+    ]
+  },
+  {
+    "id": "store-19",
+    "name": "OWND RR Nagar, Bengaluru",
+    "category": "Retail & Goods",
+    "lat": 12.9028293,
+    "lon": 77.5193455,
+    "image": "images/store-19.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Streetwear Hoodie", "price": 1299, "quantity": 10},
+      {"item": "Cargo Joggers", "price": 999, "quantity": 15}
+    ]
+  },
+  {
+    "id": "store-20",
+    "name": "Style up",
+    "category": "Retail & Goods",
+    "lat": 12.9027677,
+    "lon": 77.5196744,
+    "image": "images/store-20.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Western Top", "price": 649, "quantity": 18},
+      {"item": "Denim Skirt", "price": 799, "quantity": 12}
+    ]
+  },
+  {
+    "id": "store-21",
+    "name": "S.G.R. ENERGY SAVERS",
+    "category": "Artisans & Services",
+    "lat": 12.8965668,
+    "lon": 77.5127227,
+    "image": "images/store-21.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "LED Tube & Bulb Kit", "price": 450, "quantity": 25},
+      {"item": "Home Energy Audit & Service", "price": 350, "quantity": 10}
+    ]
+  },
+  {
+    "id": "store-22",
+    "name": "Muscle Mechanic",
+    "category": "Artisans & Services",
+    "lat": 12.9027581,
+    "lon": 77.5197917,
+    "image": "images/store-22.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Whey Protein Scoop Pack (500g)", "price": 1199, "quantity": 12},
+      {"item": "Day Pass / Trial Session", "price": 199, "quantity": 20}
+    ]
+  },
+  {
+    "id": "store-23",
+    "name": "YESHU MOBILES",
+    "category": "Artisans & Services",
+    "lat": 12.9027768,
+    "lon": 77.5203426,
+    "image": "images/store-23.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Tempered Glass + Back Cover", "price": 249, "quantity": 35},
+      {"item": "Fast Charger Adapter", "price": 599, "quantity": 20}
+    ]
+  },
+  {
+    "id": "store-24",
+    "name": "R Skyline Bike Services",
+    "category": "Artisans & Services",
+    "lat": 12.9028555,
+    "lon": 77.5189749,
+    "image": "images/store-24.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "General Bike Service", "price": 499, "quantity": 15},
+      {"item": "Engine Oil & Chain Lube", "price": 380, "quantity": 25}
+    ]
+  },
+  {
+    "id": "store-25",
+    "name": "Manjunatha Xerox",
+    "category": "Artisans & Services",
+    "lat": 12.9004247,
+    "lon": 77.5199359,
+    "image": "images/store-25.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Spiral Binding + Print Set", "price": 80, "quantity": 50},
+      {"item": "A4 Lamination", "price": 30, "quantity": 60}
+    ]
+  },
+  {
+    "id": "store-26",
+    "name": "Sri chennakeshwara provision store",
+    "category": "Artisans & Services",
+    "lat": 12.9012647,
+    "lon": 77.5210804,
+    "image": "images/store-26.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Toor Dal (1 kg)", "price": 155, "quantity": 30},
+      {"item": "Sona Masoori Rice (5 kg)", "price": 290, "quantity": 18}
+    ]
+  },
+  {
+    "id": "store-27",
+    "name": "Lakshmi Medical & General Stores",
+    "category": "Artisans & Services",
+    "lat": 12.9029732,
+    "lon": 77.5212788,
+    "image": "images/store-27.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "First-Aid Essentials Kit", "price": 220, "quantity": 20},
+      {"item": "Hand Sanitizer (500 ml)", "price": 120, "quantity": 28}
+    ]
+  },
+  {
+    "id": "store-28",
+    "name": "Adishwar Electro World",
+    "category": "Artisans & Services",
+    "lat": 12.9026866,
+    "lon": 77.5212191,
+    "image": "images/store-28.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Electric Kettle", "price": 899, "quantity": 10},
+      {"item": "Surge Protector Extension", "price": 499, "quantity": 16}
+    ]
+  },
+  {
+    "id": "store-29",
+    "name": "Mrs GEETHA Sri Sai Boutique Designers Tailoring",
+    "category": "Artisans & Services",
+    "lat": 12.9033467,
+    "lon": 77.521968,
+    "image": "images/store-29.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Blouse Stitching", "price": 450, "quantity": 15},
+      {"item": "Salwar Kameez Alteration", "price": 150, "quantity": 25}
+    ]
+  },
+  {
+    "id": "store-30",
+    "name": "GAJRAJ MEDICALS",
+    "category": "Artisans & Services",
+    "lat": 12.9031658,
+    "lon": 77.5222225,
+    "image": "images/store-30.jpg",
+    "promo": "Community passport offer — ask in store",
+    "items": [
+      {"item": "Digital BP Monitor", "price": 1350, "quantity": 8},
+      {"item": "ORS Hydration Pack (10s)", "price": 160, "quantity": 30}
     ]
   }
 ]
