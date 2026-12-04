@@ -1,7 +1,30 @@
-name
-category
-lat
-lon
-image
-promo
-items
+[
+  {
+    "id": "store-1",
+    "name": "Channasandra Fresh Bakehouse",
+    "category": "Bakery",
+    "lat": 12.9985,
+    "lon": 77.7115,
+    "image": "images/bakery.jpg",
+    "promo": "15% off sourdough & evening pastries after 6 PM",
+    "items": [
+      {"item": "Artisan Sourdough Loaf", "price": 180, "quantity": 12},
+      {"item": "Butter Croissant", "price": 95, "quantity": 20},
+      {"item": "Filter Coffee Cold Brew", "price": 140, "quantity": 8}
+    ]
+  },
+  {
+    "id": "store-2",
+    "name": "Neighborhood Organic Grocer",
+    "category": "Grocery",
+    "lat": 12.9942,
+    "lon": 77.7168,
+    "image": "images/grocer.jpg",
+    "promo": "Buy 2 kg farm tomatoes, get free curry leaves",
+    "items": [
+      {"item": "Farm Tomatoes (1 kg)", "price": 45, "quantity": 35},
+      {"item": "A2 Desi Ghee (500 ml)", "price": 620, "quantity": 10},
+      {"item": "Cold-Pressed Groundnut Oil (1 L)", "price": 240, "quantity": 15}
+    ]
+  }
+]
